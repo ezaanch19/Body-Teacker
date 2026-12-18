@@ -1,0 +1,12 @@
+# Python cache files (made automatically, not needed on GitHub)
+__pycache__/
+*.pyc
+
+# Virtual environments, if you ever make one
+venv/
+.venv/
+
+# Windows / editor junk
+Thumbs.db
+desktop.ini
+.vscode/*.log
